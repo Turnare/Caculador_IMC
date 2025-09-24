@@ -1,0 +1,54 @@
+/*css reset*/
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    line-height: 1.6;
+    background-color: blanchedalmond;
+    font-family: 'ROBOTO', sans-serif;
+}
+
+header{
+    padding: 20px;
+    background: linear-gradient(20deg, yellow, blanchedalmond);
+    
+    text-align:center;
+}
+
+header h1{
+    font-size: 24px;
+    margin-top: 10px;
+
+}
+header p{
+    font-size: 14px;
+    margin-top: 5px;
+}
+main{
+    text-align: center; 
+    background-color: bisque;
+    padding: 20px;
+    margin: 10px;
+    box-shadow: 10px;
+    border-radius: 10px;   
+    
+    
+}
+main label{
+    display: grid;
+    padding: 20px;
+
+}
+main input{
+    display: inline;
+}
+main button{
+    margin-top: 10px;
+    padding: 10px;
+}
+footer{
+     margin-top:20px;
+     
+}

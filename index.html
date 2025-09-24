@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora IMC</title>
+    
+    <!--dependencias-->
+    <link rel="stylesheet" href="css/style.css">
+    <script src="javaScript/calculadora_IMC.js"></script>
+
+</head>
+<body>
+    <header>
+        <h1>Calculadora IMC</h1>
+        <p>veja se voce esta na faixa de peso considerada saudavel</p>
+    </header>
+    
+    <main>
+        
+        <label for="pesoPessoa">Digite seu peso: (Kilos) </label>
+        <input type="number" id="pesoPessoa">
+
+        <label for="alturaPessoa">Digite sua altura: (Metros) </label>
+        <input type="number" id="alturaPessoa">
+
+        <p id="calculoImc"></p>
+        <p id="resultadoPeso"></p>
+        
+        <button onclick = calcularIMC()>Calcular</button>
+       <footer>&copy; Todos os direitos reservados</footer>
+    </main>
+</body>
+</html>
